@@ -1,7 +1,7 @@
 {
-  "latest": "3.5",
-  "versionName": "3.5",
-  "versionCode": 26,
+  "latest": "3.6",
+  "versionName": "3.6",
+  "versionCode": 27,
   "downloadUrl": "https://zakrny.pages.dev/zakrny.apk",
-  "whatsNew": "• تعديل بسيط في كلام التواصل في الإعدادات.\n• بياناتك وإعداداتك وسلسلتك زي ما هي."
+  "whatsNew": "• شلنا خطوة التراجع بعد الاختيار، عشان التذكير يقفل على طول.\n• بياناتك وإعداداتك وسلسلتك زي ما هي."
 }
